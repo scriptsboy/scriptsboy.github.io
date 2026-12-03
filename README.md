@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/scriptsboy/scriptsboy.github.io/master/assets/github-contribution-grid-snake.svg" width="460" alt="contribution graph" />
 
-# 鲜橙加冰 · scriptsboy
+# SCRIPTSBOY's Blog
 
 **Systems Engineer · OpenWrt & Linux Practitioner · Technical Writer**
 
